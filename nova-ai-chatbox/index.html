@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova AI Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">✦</span><span>Nova AI</span></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-label">YOUR ASSISTANT</div>
+      <div class="side-note">A simple AI chat demo<br>built with HTML, CSS & JavaScript.</div>
+      <div class="side-bottom">Made for learning ✨</div>
+    </aside>
+
+    <section class="chat-area">
+      <header class="topbar">
+        <div><span class="status-dot"></span> Nova Assistant</div>
+        <span class="model-tag">DEMO VERSION</span>
+      </header>
+
+      <div class="messages" id="messages">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <h1>What can I help you with?</h1>
+          <p>Ask a question or choose a suggestion to get started.</p>
+          <div class="suggestions">
+            <button class="suggestion">Explain artificial intelligence</button>
+            <button class="suggestion">Give me a Java learning plan</button>
+            <button class="suggestion">Suggest a beginner project</button>
+            <button class="suggestion">What is machine learning?</button>
+          </div>
+        </div>
+      </div>
+
+      <form class="composer" id="chatForm">
+        <input id="userInput" type="text" placeholder="Message Nova AI..." autocomplete="off" required>
+        <button type="submit" aria-label="Send message">➤</button>
+      </form>
+      <p class="disclaimer">Nova AI Demo can make mistakes. This version uses sample responses, not a live AI model.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
